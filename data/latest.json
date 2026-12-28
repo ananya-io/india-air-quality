@@ -4,103 +4,103 @@
    "city": "Delhi",
    "lat": 28.6139,
    "lon": 77.209,
-   "nitrogen_dioxide": 15.9,
-   "observed": "2026-12-27T13:00",
-   "ozone": 145.0,
-   "pm10": 112.0,
-   "pm2_5": 107.6
+   "nitrogen_dioxide": 16.9,
+   "observed": "2026-12-28T14:00",
+   "ozone": 113.0,
+   "pm10": 39.8,
+   "pm2_5": 38.4
   },
   {
    "city": "Mumbai",
    "lat": 19.076,
    "lon": 72.8777,
-   "nitrogen_dioxide": 9.6,
-   "observed": "2026-12-27T13:00",
-   "ozone": 117.0,
-   "pm10": 41.8,
-   "pm2_5": 38.0
+   "nitrogen_dioxide": 11.7,
+   "observed": "2026-12-28T14:00",
+   "ozone": 151.0,
+   "pm10": 40.9,
+   "pm2_5": 38.1
   },
   {
    "city": "Bengaluru",
    "lat": 12.9716,
    "lon": 77.5946,
-   "nitrogen_dioxide": 2.2,
-   "observed": "2026-12-27T13:00",
-   "ozone": 108.0,
-   "pm10": 15.8,
-   "pm2_5": 12.5
+   "nitrogen_dioxide": 3.2,
+   "observed": "2026-12-28T14:00",
+   "ozone": 96.0,
+   "pm10": 11.5,
+   "pm2_5": 8.9
   },
   {
    "city": "Kolkata",
    "lat": 22.5726,
    "lon": 88.3639,
-   "nitrogen_dioxide": 3.7,
-   "observed": "2026-12-27T13:00",
-   "ozone": 240.0,
-   "pm10": 85.0,
-   "pm2_5": 82.0
+   "nitrogen_dioxide": 7.2,
+   "observed": "2026-12-28T14:00",
+   "ozone": 231.0,
+   "pm10": 103.6,
+   "pm2_5": 100.4
   },
   {
    "city": "Chennai",
    "lat": 13.0827,
    "lon": 80.2707,
-   "nitrogen_dioxide": 1.2,
-   "observed": "2026-12-27T13:00",
-   "ozone": 73.0,
-   "pm10": 11.5,
-   "pm2_5": 7.6
+   "nitrogen_dioxide": 1.9,
+   "observed": "2026-12-28T14:00",
+   "ozone": 69.0,
+   "pm10": 17.3,
+   "pm2_5": 11.4
   },
   {
    "city": "Hyderabad",
    "lat": 17.385,
    "lon": 78.4867,
-   "nitrogen_dioxide": 2.6,
-   "observed": "2026-12-27T13:00",
-   "ozone": 117.0,
-   "pm10": 42.1,
-   "pm2_5": 38.8
+   "nitrogen_dioxide": 2.1,
+   "observed": "2026-12-28T14:00",
+   "ozone": 134.0,
+   "pm10": 31.0,
+   "pm2_5": 28.0
   },
   {
    "city": "Ahmedabad",
    "lat": 23.0225,
    "lon": 72.5714,
-   "nitrogen_dioxide": 1.8,
-   "observed": "2026-12-27T13:00",
-   "ozone": 121.0,
-   "pm10": 27.1,
-   "pm2_5": 22.7
+   "nitrogen_dioxide": 4.1,
+   "observed": "2026-12-28T14:00",
+   "ozone": 130.0,
+   "pm10": 28.1,
+   "pm2_5": 25.7
   },
   {
    "city": "Pune",
    "lat": 18.5204,
    "lon": 73.8567,
-   "nitrogen_dioxide": 0.8,
-   "observed": "2026-12-27T13:00",
-   "ozone": 143.0,
-   "pm10": 42.3,
-   "pm2_5": 38.5
+   "nitrogen_dioxide": 2.1,
+   "observed": "2026-12-28T14:00",
+   "ozone": 133.0,
+   "pm10": 28.9,
+   "pm2_5": 26.5
   },
   {
    "city": "Jaipur",
    "lat": 26.9124,
    "lon": 75.7873,
-   "nitrogen_dioxide": 2.6,
-   "observed": "2026-12-27T13:00",
-   "ozone": 142.0,
-   "pm10": 82.7,
-   "pm2_5": 78.5
+   "nitrogen_dioxide": 3.0,
+   "observed": "2026-12-28T14:00",
+   "ozone": 136.0,
+   "pm10": 72.4,
+   "pm2_5": 67.8
   },
   {
    "city": "Lucknow",
    "lat": 26.8467,
    "lon": 80.9462,
-   "nitrogen_dioxide": 8.0,
-   "observed": "2026-12-27T13:00",
-   "ozone": 106.0,
-   "pm10": 115.5,
-   "pm2_5": 109.2
+   "nitrogen_dioxide": 3.2,
+   "observed": "2026-12-28T14:00",
+   "ozone": 114.0,
+   "pm10": 33.1,
+   "pm2_5": 31.5
   }
  ],
  "source": "Open-Meteo air quality API",
- "updated": "2026-12-27T13:07:27+05:30"
+ "updated": "2026-12-28T14:08:31+05:30"
 }
